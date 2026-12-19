@@ -3,6 +3,6 @@ pytest==9.2.0
 pytest-cov==7.1.0
 ruff==0.17.6
 black==26.10.1
-mypy==2.4.0
+mypy==2.4.1
 bandit==1.8.2
 pip-audit==2.10.1
